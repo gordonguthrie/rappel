@@ -17,7 +17,8 @@ config :rappel_web, RappelWeb.Endpoint,
       "--mode",
       "development",
       "--watch-stdin",
-      cd: Path.expand("../apps/rappel_web/assets", __DIR__)
+      cd: Path.expand("../apps/rappel_web/assets", __DIR__),
+      env: [{"NODE_OPTIONS", "--openssl-legacy-provider"}]
     ]
   ]
 
